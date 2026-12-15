@@ -1,5 +1,5 @@
 Rupee comeback · Finance · Short · v1 (trimmed)
-Framework: bold-claim hook (paradox) → pattern interrupts ("Par ruko", "Galat", "Ab asli jhatka") every 8-10 s → cause chain → twist → loop question.
+Framework: bold-claim hook (paradox) → pattern interrupts ("Par ruko", "Nateeja?", "Ab asli jhatka") every 8-10 s → cause chain → twist → loop question.
 
 Jo rupaya is saal record neeche gira tha...
 usi ne pichhle mahine... aath saal ki sabse badi chhalaang maari.
